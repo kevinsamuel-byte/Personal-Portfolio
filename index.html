@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Hello, I'm <span>Rohith V</span></h1>
+    <p>Aspiring Web Developer | Designer | Creator</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+      <p>
+    I am a passionate programmer with experience in building web applications, 
+    solving complex problems, and writing clean, efficient code. I enjoy learning 
+    new technologies, contributing to open-source projects, and continuously improving 
+    my skills in languages like <strong>JavaScript, Python, and C++</strong>.
+  </p>
+  <p>
+    When I'm not coding, I love exploring algorithm challenges, working on personal projects, 
+    and sharing knowledge with the programming community.
+  </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skill-box">
+      <p>HTML</p>
+      <div class="progress"><div style="width: 90%"></div></div>
+      <p>CSS</p>
+      <div class="progress"><div style="width: 85%"></div></div>
+      <p>JavaScript</p>
+      <div class="progress"><div style="width: 75%"></div></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <h3>Project 1</h3>
+        <p>My first porject is totally about creating a personal portfolio page for myself by using html,css and javascript.</p>
+        <a href="#" target="_blank">View</a>
+      </div>
+      <div class="project-card">
+        <h3>Project 2</h3>
+        <p>My another porject is about an E-book reader website.It is a site where people can access a variety of books of 
+        different genres and read them online or download them for offline reading.
+        </p>
+        <a href="#" target="_blank">View</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Your Name. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
